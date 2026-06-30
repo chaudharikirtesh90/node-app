@@ -3,7 +3,7 @@ version: 0.2
 env:
   variables:
     AWS_DEFAULT_REGION: ap-south-1
-    ACCOUNT_ID: 276375887088
+    ACCOUNT_ID: 217722171233
     IMAGE_REPO_NAME: node-app
 
 phases:
